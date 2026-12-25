@@ -1,0 +1,4 @@
+airline:
+  booking:
+    reservation-timeout: 5m
+    max-passengers: 3
