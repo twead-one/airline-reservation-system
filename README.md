@@ -1,2 +1,2 @@
 # airline-reservation-system
-Airline reservation backend system built with Java and Spring Boot
+Airline reservation backend system built with Java and Spring Boot.
