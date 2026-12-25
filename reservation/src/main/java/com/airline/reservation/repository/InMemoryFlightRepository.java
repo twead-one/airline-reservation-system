@@ -1,6 +1,8 @@
 package com.airline.reservation.repository;
 
 import com.airline.reservation.domain.Flight;
+import org.springframework.stereotype.Repository;
+
 import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
@@ -8,6 +10,7 @@ import java.util.Objects;
 import java.util.Optional;
 import java.util.UUID;
 
+@Repository
 public class InMemoryFlightRepository implements FlightRepository {
 	private final HashMap<UUID, Flight> flights = new HashMap<>();
 
