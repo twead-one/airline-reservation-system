@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: reservation
+
+airline:
+  name: Lufthansa
+  booking:
+    reservation-timeout: 15m
+    max-passengers: 9
+    enabled: true
